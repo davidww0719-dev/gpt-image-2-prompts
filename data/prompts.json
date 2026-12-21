@@ -1,0 +1,333 @@
+{
+  "name": "GPT Image 2 Prompts",
+  "count": 25,
+  "license": "CC-BY-4.0",
+  "author": "Ethan Chen, Pix2AI Labs",
+  "prompts": [
+    {
+      "id": "E01",
+      "title": "Handmade Soap Flat Lay",
+      "category": "Product Photos",
+      "prompt": "Create an original overhead product photograph of three unbranded handmade oat soap bars on ivory linen, with scattered oats and a small wooden tray. Show the cut texture clearly, soft morning side light, warm neutral colors, generous space between objects. No people, packaging text, logos, watermarks or recognizable branded shapes.",
+      "change": [
+        "three unbranded handmade oat soap bars → your product and count",
+        "ivory linen, scattered oats, small wooden tray → surface and props"
+      ],
+      "watch_out": "Keep 'generous space between objects' if you plan to crop for a marketplace square.",
+      "aspect_ratio": "1:1",
+      "image": "images/product-handmade-soap-flat-lay.webp"
+    },
+    {
+      "id": "E02",
+      "title": "Trail Backpack Detail",
+      "category": "Product Photos",
+      "prompt": "Photograph a single unbranded rust-orange hiking backpack standing on a pale stone studio plinth. Three-quarter view, believable woven fabric, visible stitching, straps and zipper pulls, soft directional light and a muted blue background. Keep the entire bag inside the frame. No people, labels, text, logos or recognizable branded design.",
+      "change": [
+        "rust-orange hiking backpack → product and color",
+        "pale stone studio plinth, muted blue background → set"
+      ],
+      "watch_out": "'Keep the entire bag inside the frame' asks the model not to crop the straps; check the edges of the output anyway.",
+      "aspect_ratio": "3:4",
+      "image": "images/product-hiking-backpack-studio.webp"
+    },
+    {
+      "id": "E03",
+      "title": "Sculptural Table Lamp",
+      "category": "Product Photos",
+      "prompt": "Create an original interior product photograph of an unbranded sculptural table lamp with a cream pleated shade and walnut base on a simple side table. Warm lamp glow against a cool dusk wall, realistic fabric and wood grain, restrained styling, empty space to the left. No people, lettering, logos or recognizable designer-product replicas.",
+      "change": [
+        "sculptural table lamp with a cream pleated shade and walnut base → product",
+        "cool dusk wall → room mood"
+      ],
+      "watch_out": "'Empty space to the left' leaves room for a headline if you reuse the image as a banner.",
+      "aspect_ratio": "4:3",
+      "image": "images/product-table-lamp-interior.webp"
+    },
+    {
+      "id": "E04",
+      "title": "Ceramic Bowl Collection",
+      "category": "Product Photos",
+      "prompt": "Create a clean catalog photograph of three original handmade ceramic bowls in chalk white, clay pink and moss green, arranged at different heights on a seamless light-gray background. Show glaze variation and believable contact shadows, crisp edges, broad softbox lighting. No food, people, text, logos or recognizable branded patterns.",
+      "change": [
+        "three handmade ceramic bowls in chalk white, clay pink and moss green → items and colors",
+        "seamless light-gray background → backdrop"
+      ],
+      "watch_out": "Light gray, not white: if a marketplace needs pure white (RGB 255), clean the background after generation.",
+      "aspect_ratio": "1:1",
+      "image": "images/product-ceramic-bowls-catalog.webp"
+    },
+    {
+      "id": "E05",
+      "title": "Paper-Cut Wildflower Meadow",
+      "category": "Wallpapers & Illustrations",
+      "prompt": "Create an original layered paper-cut illustration of a wildflower meadow with daisies, poppies, grasses and tiny butterflies. Visible paper edges and gentle cast shadows, coral, butter-yellow and sage palette, a calm pale sky occupying the upper third for phone icons. No people, lettering, logos, watermarks or existing characters.",
+      "change": [
+        "daisies, poppies, grasses and tiny butterflies → subject",
+        "coral, butter-yellow and sage → palette"
+      ],
+      "watch_out": "The pale sky in the upper third is there for phone icons; keep it if the image is a lock screen.",
+      "aspect_ratio": "9:16",
+      "image": "images/wallpaper-paper-cut-wildflower-meadow.webp"
+    },
+    {
+      "id": "E06",
+      "title": "Deep-Sea Light Garden",
+      "category": "Wallpapers & Illustrations",
+      "prompt": "Create an original panoramic illustration of a deep-sea garden with translucent jellyfish, branching coral and drifting particles. Luminous cyan and violet against dark navy, delicate etched textures, spacious composition, one clear focal cluster on the right. Natural marine forms rather than humanoid characters. No words, logos, watermarks or references to existing fictional worlds.",
+      "change": [
+        "translucent jellyfish, branching coral → scene",
+        "cyan and violet against dark navy → palette"
+      ],
+      "watch_out": "'One clear focal cluster on the right' keeps desktop icons on the left readable.",
+      "aspect_ratio": "16:9",
+      "image": "images/wallpaper-deep-sea-light-garden.webp"
+    },
+    {
+      "id": "E07",
+      "title": "Tactile Color Waves",
+      "category": "Wallpapers & Illustrations",
+      "prompt": "Design an original abstract phone wallpaper made of flowing matte clay ribbons in terracotta, peach and dusty blue. Soft tactile surfaces, subtle studio shadows, smooth broad curves, quiet upper quarter with low detail for a clock. No objects from recognizable products, no people, letters, logos or watermarks.",
+      "change": [
+        "matte clay ribbons → material",
+        "terracotta, peach and dusty blue → palette"
+      ],
+      "watch_out": "'Quiet upper quarter with low detail for a clock' asks for a calm area behind the lock-screen time.",
+      "aspect_ratio": "9:16",
+      "image": "images/wallpaper-abstract-clay-waves.webp"
+    },
+    {
+      "id": "E08",
+      "title": "Woodland Botanical Study",
+      "category": "Wallpapers & Illustrations",
+      "prompt": "Create an original colored-pencil botanical illustration of woodland mushrooms, fern fronds, acorns and fallen leaves arranged as an airy specimen composition on warm cream paper. Fine pencil grain, earthy reds and greens, balanced negative space. No specimen labels, words, people, logos, watermarks or existing storybook characters.",
+      "change": [
+        "woodland mushrooms, fern fronds, acorns and fallen leaves → specimens",
+        "warm cream paper → paper tone"
+      ],
+      "watch_out": "'No specimen labels' keeps the sheet free of captions; add names later if you need them.",
+      "aspect_ratio": "3:4",
+      "image": "images/illustration-colored-pencil-botanical.webp"
+    },
+    {
+      "id": "E09",
+      "title": "Ceramic Artist Portrait",
+      "category": "Portraits",
+      "prompt": "Create an original realistic environmental portrait of a fictional Black woman aged about 45 in her pottery studio. She faces the camera with a relaxed smile, both eyes and her entire face clearly visible; her clay-marked hands rest below chest level. Shelves of simple bowls softly blurred behind her, natural side light. No text, logos, celebrity resemblance or face obstruction.",
+      "change": [
+        "Black woman aged about 45 → person (keep 'fictional')",
+        "pottery studio, shelves of simple bowls → workplace"
+      ],
+      "watch_out": "'Both eyes and her entire face clearly visible' and 'hands below chest level' ask for hands to stay clear of the face; check the output before using it.",
+      "aspect_ratio": "3:4",
+      "image": "images/portrait-ceramic-artist-environmental.webp"
+    },
+    {
+      "id": "E10",
+      "title": "Silver-Haired Studio Portrait",
+      "category": "Portraits",
+      "prompt": "Create an original realistic studio portrait of a fictional white man aged about 65 with silver hair and a neatly trimmed beard, wearing a plain forest-green knit shirt. Head and shoulders, facing forward, entire face and both eyes unobstructed, charcoal background, gentle broad lighting and natural skin texture. No text, logos, accessories covering the face or resemblance to a celebrity.",
+      "change": [
+        "white man aged about 65 with silver hair and a neatly trimmed beard → person",
+        "plain forest-green knit shirt, charcoal background → wardrobe and backdrop"
+      ],
+      "watch_out": "Keep 'no resemblance to a celebrity' in every portrait prompt.",
+      "aspect_ratio": "1:1",
+      "image": "images/portrait-silver-haired-studio.webp"
+    },
+    {
+      "id": "E11",
+      "title": "Outdoor Runner Portrait",
+      "category": "Portraits",
+      "prompt": "Create an original realistic waist-up portrait of a fictional Latina woman aged about 35 after a relaxed morning run on a coastal path. Plain cobalt athletic top, open sky, soft sunrise light, natural expression. Face turned toward the camera, both eyes and all facial features clear, hands below the face. No sunglasses, hats, text, logos, celebrity likeness or other people.",
+      "change": [
+        "Latina woman aged about 35 → person",
+        "coastal path, plain cobalt athletic top → place and outfit"
+      ],
+      "watch_out": "Written for 4:5; the ChatGPT / Codex image setup we used offered no 4:5 option, so it was generated at 3:4.",
+      "aspect_ratio": "4:5 (generated at 3:4)",
+      "image": "images/portrait-outdoor-runner-sunrise.webp"
+    },
+    {
+      "id": "E12",
+      "title": "Easter Paper Garden",
+      "category": "Greeting Cards",
+      "prompt": "Design an original Easter greeting card with a layered paper garden of tulips, pastel painted eggs and a small ordinary rabbit silhouette. Cream background, soft lilac and yellow accents, refined paper texture. Set the exact words “Happy Easter” prominently in readable hand lettering; no other text, logos, watermarks or recognizable fictional characters.",
+      "change": [
+        "“Happy Easter” → your card text (keep the quotes)",
+        "tulips, pastel painted eggs, rabbit silhouette → motifs"
+      ],
+      "watch_out": "Quote the exact words and add 'no other text'; every card in this set uses that pairing. Still check the spelling at full size.",
+      "aspect_ratio": "3:4",
+      "image": "images/card-easter-paper-garden.webp"
+    },
+    {
+      "id": "E13",
+      "title": "Halloween Pumpkin Porch",
+      "category": "Greeting Cards",
+      "prompt": "Design an original Halloween greeting card showing a welcoming porch with carved pumpkins, autumn leaves and warm candlelight. Playful illustrated style, deep plum and orange palette, no people and no horror imagery. Include exactly “Happy Halloween” in bold readable lettering. No additional words, branded objects, logos, watermarks or existing characters.",
+      "change": [
+        "“Happy Halloween” → card text",
+        "deep plum and orange → palette"
+      ],
+      "watch_out": "'No people and no horror imagery' keeps it family-friendly.",
+      "aspect_ratio": "3:4",
+      "image": "images/card-halloween-pumpkin-porch.webp"
+    },
+    {
+      "id": "E14",
+      "title": "Thanksgiving Harvest Table",
+      "category": "Greeting Cards",
+      "prompt": "Design an original Thanksgiving greeting card featuring a still life of pumpkins, pears, wheat stems and a folded linen napkin on a wooden table. Warm ochre and burgundy watercolor, spacious cream border. Include the exact text “Happy Thanksgiving” and, beneath it, “With gratitude”. No people, additional wording, logos, watermarks or branded products.",
+      "change": [
+        "“Happy Thanksgiving” / “With gratitude” → two lines of text",
+        "pumpkins, pears, wheat stems → still life"
+      ],
+      "watch_out": "Two text lines are named in order (title, then 'beneath it'); keep that order when you swap them.",
+      "aspect_ratio": "4:3",
+      "image": "images/card-thanksgiving-harvest-table.webp"
+    },
+    {
+      "id": "E15",
+      "title": "Valentine Letterpress Hearts",
+      "category": "Greeting Cards",
+      "prompt": "Create an original Valentine’s Day greeting card with two interlocking abstract paper hearts and a subtle letterpress impression on blush cotton paper. Burgundy and rose palette, restrained editorial layout, no people. Show exactly “Happy Valentine’s Day” in clear serif lettering. No additional text, logos, watermarks or references to existing characters or brands.",
+      "change": [
+        "“Happy Valentine’s Day” → card text",
+        "burgundy and rose, blush cotton paper → palette and paper"
+      ],
+      "watch_out": "Naming the type style ('clear serif lettering') helps the text stay readable.",
+      "aspect_ratio": "3:4",
+      "image": "images/card-valentine-letterpress-hearts.webp"
+    },
+    {
+      "id": "E16",
+      "title": "Mother’s Day Flower Card",
+      "category": "Greeting Cards",
+      "prompt": "Design an original Mother’s Day greeting card with a loose watercolor bouquet of peonies, sweet peas and greenery tied with a plain ribbon, against warm white paper. Delicate botanical detail, ample breathing room. Include exactly “Happy Mother’s Day” and “Thank you for everything”. No people, other text, logos, watermarks or branded objects.",
+      "change": [
+        "“Happy Mother’s Day” / “Thank you for everything” → card text",
+        "peonies, sweet peas → flowers"
+      ],
+      "watch_out": "Small second lines can come out tiny; check them at full size before printing.",
+      "aspect_ratio": "3:4",
+      "image": "images/card-mothers-day-watercolor-bouquet.webp"
+    },
+    {
+      "id": "E17",
+      "title": "Father’s Day Lakeside Card",
+      "category": "Greeting Cards",
+      "prompt": "Design an original Father’s Day greeting card with an empty wooden canoe beside a quiet lakeside dock, reeds and soft morning reflections. Contemporary gouache illustration, navy and warm sand colors. Include exactly “Happy Father’s Day” and “Here’s to more adventures”. No people, additional wording, logos, watermarks or recognizable branded equipment.",
+      "change": [
+        "“Happy Father’s Day” / “Here’s to more adventures” → card text",
+        "empty wooden canoe, lakeside dock → scene"
+      ],
+      "watch_out": "'No recognizable branded equipment' keeps outdoor gear logo-free.",
+      "aspect_ratio": "4:3",
+      "image": "images/card-fathers-day-lakeside-canoe.webp"
+    },
+    {
+      "id": "E18",
+      "title": "GROW Botanical Lettermark",
+      "category": "Logos & Lettering",
+      "prompt": "Create an original flat vector-style lettering study using exactly “GROW” in uppercase. Integrate a small abstract sprout into the letter G while keeping every letter immediately readable. Forest green on warm white, balanced spacing, centered single composition. This is a generic word study, not an existing company identity. No other text, mockups, gradients, existing logos or watermarks.",
+      "change": [
+        "“GROW” → your word (keep 'exactly' and the quotes)",
+        "small abstract sprout in the letter G → the symbol and which letter"
+      ],
+      "watch_out": "A lettering study, not a trademark: check any word mark for conflicts before using it as a real logo.",
+      "aspect_ratio": "1:1",
+      "image": "images/lettering-grow-botanical-lettermark.webp"
+    },
+    {
+      "id": "E19",
+      "title": "NORTH Compass Type",
+      "category": "Logos & Lettering",
+      "prompt": "Design an original geometric wordmark study spelling exactly “NORTH”. Use sturdy uppercase letterforms with a subtle original compass notch in the O, black and muted orange on white, crisp flat edges and clear small-size readability. Treat it as conceptual typography with no connection to an existing business. No other words, existing symbols, branded mockups, watermarks or copied logos.",
+      "change": [
+        "“NORTH” → your word",
+        "compass notch in the O → the detail and letter"
+      ],
+      "watch_out": "'Clear small-size readability' pushes the model toward simple, sturdy letterforms.",
+      "aspect_ratio": "1:1",
+      "image": "images/lettering-north-geometric-wordmark.webp"
+    },
+    {
+      "id": "E20",
+      "title": "FLOW Monoline Script",
+      "category": "Logos & Lettering",
+      "prompt": "Create an original monoline lettering design spelling exactly “FLOW”. Four connected yet clearly distinguishable uppercase letters, one continuous flowing stroke, deep blue on ivory, generous negative space, a clean flat graphic rather than a three-dimensional object. Generic lettering exercise, no existing brand reference. No extra text, icons, mockups, copied logos or watermarks.",
+      "change": [
+        "“FLOW” → your word",
+        "deep blue on ivory → colors"
+      ],
+      "watch_out": "'Connected yet clearly distinguishable' balances script flow and legibility; drop it and letters may merge.",
+      "aspect_ratio": "1:1",
+      "image": "images/lettering-flow-monoline-script.webp"
+    },
+    {
+      "id": "E21",
+      "title": "MAKE Cut-Paper Type",
+      "category": "Logos & Lettering",
+      "prompt": "Create an original typographic emblem spelling exactly “MAKE”, built from bold cut-paper letter shapes in cobalt, coral and yellow. Keep the four uppercase letters fully readable, use a compact rectangular arrangement on off-white, subtle paper grain with flat graphic lighting. No existing brand reference, additional words, sticker sheets, mockups, copied logos or watermarks.",
+      "change": [
+        "“MAKE” → your word",
+        "cobalt, coral and yellow → paper colors"
+      ],
+      "watch_out": "'Flat graphic lighting' keeps it a graphic instead of a photo of paper.",
+      "aspect_ratio": "4:3",
+      "image": "images/lettering-make-cut-paper-type.webp"
+    },
+    {
+      "id": "E22",
+      "title": "Stay Curious Editorial Lettering",
+      "category": "Logos & Lettering",
+      "prompt": "Design an original two-line hand-lettered composition reading exactly “STAY CURIOUS”. Use expressive cream serif lettering on a dark aubergine background, carefully balanced swashes that never hide a letter, subtle print texture, centered layout. A generic phrase poster mark with no existing brand reference. No other words, borrowed logos, characters, mockups or watermarks.",
+      "change": [
+        "“STAY CURIOUS” → your two-line phrase",
+        "cream serif on dark aubergine → colors"
+      ],
+      "watch_out": "'Swashes that never hide a letter' is the guard against decorative strokes covering text.",
+      "aspect_ratio": "4:3",
+      "image": "images/lettering-stay-curious-editorial.webp"
+    },
+    {
+      "id": "E23",
+      "title": "Rooftop Greenhouse Cutaway",
+      "category": "Comics & Storyboards",
+      "prompt": "Create an original comic environment sheet showing a rooftop greenhouse as one coherent cutaway view: potting bench, water tank, seed shelves, glass roof and an exterior stair. Clear spatial relationships, clean ink lines with muted green watercolor, daylight, no people. Leave all labels and signs blank. No text, logos, watermarks or elements copied from existing fictional settings.",
+      "change": [
+        "rooftop greenhouse → location",
+        "potting bench, water tank, seed shelves, glass roof, exterior stair → parts to show"
+      ],
+      "watch_out": "'Leave all labels and signs blank' avoids garbled signage; add text later in an editor.",
+      "aspect_ratio": "16:9",
+      "image": "images/comic-rooftop-greenhouse-cutaway.webp"
+    },
+    {
+      "id": "E24",
+      "title": "Adult Explorer Expression Sheet",
+      "category": "Comics & Storyboards",
+      "prompt": "Create an original six-expression comic character sheet of the same fictional adult woman aged 40, with short dark curls and a plain orange field jacket: neutral, joyful, puzzled, worried, determined and relieved. Arrange six equally sized head-and-shoulders views in two rows, consistent features and lighting, full faces and both eyes visible. No text, logos, face-covering accessories or existing character likeness.",
+      "change": [
+        "adult woman aged 40, short dark curls, plain orange field jacket → character",
+        "neutral, joyful, puzzled, worried, determined, relieved → six expressions"
+      ],
+      "watch_out": "Listing the six expressions in order and asking for 'two rows' requests a fixed grid; check that each cell holds one expression and the character stays the same.",
+      "aspect_ratio": "3:2",
+      "image": "images/comic-character-expression-sheet.webp"
+    },
+    {
+      "id": "E25",
+      "title": "Silent Repair Storyboard",
+      "category": "Comics & Storyboards",
+      "prompt": "Draw an original three-panel horizontal comic with equal panels and clear gutters. The same fictional adult male mechanic aged 50 repairs a small plain desk fan: left, he examines the stopped fan; middle, he tightens its base screw with the fan unplugged; right, the reassembled fan runs and he smiles. Keep his full face visible, consistent clothing and workshop. No dialogue, sound effects, panel numbers, logos or existing characters.",
+      "change": [
+        "adult male mechanic aged 50 → character",
+        "repairs a small plain desk fan → the three beats"
+      ],
+      "watch_out": "Describe each panel left, middle, right; 'no dialogue, sound effects, panel numbers' keeps the strip text-free.",
+      "aspect_ratio": "16:9",
+      "image": "images/comic-three-panel-repair-strip.webp"
+    }
+  ]
+}
